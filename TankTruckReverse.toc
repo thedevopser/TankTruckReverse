@@ -1,9 +1,9 @@
-## Interface: 120100, 120105
+## Interface: 120100, 120105, 120107
 ## Title: TankTruckReverse
 ## Notes: Plays a truck-reversing beep when a tank backpedals in combat
 ## Notes-frFR: Joue un bip de camion qui recule quand un tank recule en combat
 ## Author: TheDevOpser
-## Version: 1.2.2
+## Version: 1.2.3
 ## SavedVariables: TankTruckReverseDB
 ## IconTexture: Interface\AddOns\TankTruckReverse\Textures\icon
 
