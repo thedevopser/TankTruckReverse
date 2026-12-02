@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## [1.2.3] - 2026-12-02
+
+### Changed
+- Added World of Warcraft 12.1.7 compatibility (`## Interface: 120100, 120105, 120107`).
+
 ## [1.2.2] - 2026-10-13
 
 ### Changed
